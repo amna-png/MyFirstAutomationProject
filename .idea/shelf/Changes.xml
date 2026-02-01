@@ -1,0 +1,28 @@
+<changelist name="Changes" date="1769953387913" recycled="false">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/shelved.patch" />
+  <option name="DESCRIPTION" value="Changes" />
+  <binary>
+    <option name="AFTER_PATH" value="test-output/bullet_point.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/bullet_point.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="test-output/collapseall.gif" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/collapseall.gif" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="test-output/failed.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/failed.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="test-output/navigator-bullet.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/navigator-bullet.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="test-output/passed.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/passed.png" />
+  </binary>
+  <binary>
+    <option name="AFTER_PATH" value="test-output/skipped.png" />
+    <option name="SHELVED_PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/skipped.png" />
+  </binary>
+</changelist>
